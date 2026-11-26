@@ -4,7 +4,8 @@
 
 ## Facts
 
-- Platform: Android (Google Play). Price: free. Genre: puzzle, music, casual.
+- Platform: Android (Google Play: https://play.google.com/store/apps/details?id=com.oriyakli.musikli). Price: free, with optional reward videos.
+- Genre: puzzle, music, casual.
 - Content: 200 levels in 20 worlds, each built on a different famous melody.
 - Modes: level campaign, daily challenge, weekly champions leaderboard.
 - Works offline. No account required.
@@ -47,7 +48,22 @@ No. Every melody is in the public domain: traditional tunes and works by compose
 Yes. All 200 levels and the daily challenge work without a connection. Only accounts and the global leaderboard need the internet.
 
 ### Is Musikli free?
-Yes. The game is free to play and can be played as a guest without creating an account.
+Yes. The game is free to play and can be played as a guest without creating an account. It contains optional reward videos (ads) that you choose to watch for a bonus; there are no banners and no ads that interrupt play.
+
+### Is Musikli like Piano Tiles?
+No. There is no rhythm and there are no falling tiles. It is a logic puzzle: you work out the order to tap the notes, and clearing the board plays the melody.
+
+### Is Musikli relaxing?
+Yes. Levels are short, no account is needed, and the sounds are gentle piano and music-box tones. Speed rounds are optional.
+
+### What platforms is Musikli available on?
+Android, on Google Play. An iOS version is not available yet.
+
+### Is Musikli suitable for children?
+The tunes are kid-friendly nursery songs and classics, but the app is rated for ages 13 and over and is not directed at children.
+
+### How many levels does Musikli have?
+200 levels in 20 worlds, plus a daily challenge and a Level Maker where you build your own boards.
 
 ### Which melodies are in Musikli?
 200 well-known tunes, including Twinkle, Twinkle, Little Star, Ode to Joy, Fur Elise, Eine kleine Nachtmusik, Bridal Chorus, Swan Lake, Flight of the Bumblebee.
