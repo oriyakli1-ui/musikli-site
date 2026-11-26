@@ -5,62 +5,207 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Musikli - Relaxing Piano Music Puzzle Game for Android</title>
 <meta name="description" content="Musikli is a free, relaxing music puzzle game for Android. Tap winding notes off the board and every note you free plays the next part of a famous melody. 200 levels, works offline.">
+<meta name="theme-color" content="#1b0f4a">
+<link rel="canonical" href="https://oriyakli1-ui.github.io/musikli-site/">
+<link rel="icon" href="icon.png">
+<link rel="preload" as="image" href="img/hero.webp" type="image/webp" fetchpriority="high">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Musikli">
+<meta property="og:title" content="Musikli - Relaxing Piano Music Puzzle Game for Android">
+<meta property="og:description" content="Musikli is a free, relaxing music puzzle game for Android. Tap winding notes off the board and every note you free plays the next part of a famous melody. 200 levels, works offline.">
+<meta property="og:url" content="https://oriyakli1-ui.github.io/musikli-site/">
+<meta property="og:image" content="https://oriyakli1-ui.github.io/musikli-site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Musikli: free the notes, play the melody. 200 famous tunes.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Musikli - Relaxing Piano Music Puzzle Game for Android">
+<meta name="twitter:description" content="Musikli is a free, relaxing music puzzle game for Android. Tap winding notes off the board and every note you free plays the next part of a famous melody. 200 levels, works offline.">
+<meta name="twitter:image" content="https://oriyakli1-ui.github.io/musikli-site/og.png">
 <style>
-  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #1b0f4a; color: #ece8ff; line-height: 1.6; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
-  h1 { color: #ffd84d; font-size: 2rem; margin: 0 0 4px; }
-  h2 { color: #ffd84d; font-size: 1.2rem; margin: 28px 0 8px; }
-  a { color: #7fd0ff; }
-  .muted { color: #bdb2ee; font-size: 0.95rem; }
-  nav { margin: 0 0 24px; font-size: 0.95rem; }
-  nav a { margin-right: 14px; }
-  ol, ul { padding-left: 22px; }
-  .card { background: #2f1c78; border: 2px solid #5b3fd0; border-radius: 16px; padding: 16px 18px; margin-top: 16px; }
+:root{--ink:#150b3b;--violet:#2a1870;--grape:#4a2bb8;--pink:#ff5a7a;--sun:#ffd84d;--cloud:#ece8ff;--mist:#bdb2ee;--rounded:"Arial Rounded MT Bold","Nunito","Trebuchet MS",ui-rounded,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--ink)}
+body{margin:0;font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--cloud);background:radial-gradient(120% 60% at 50% 0,#3b21a0 0,var(--ink) 62%) no-repeat,var(--ink)}
+a{color:#8fd8ff}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--rounded);font-weight:800;line-height:1.1;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,4.2vw,2.5rem);color:var(--sun)}
+.top{display:flex;align-items:center;justify-content:space-between;padding:16px 20px}
+.brand{display:flex;align-items:center;gap:10px;font:800 1.4rem var(--rounded);color:var(--sun);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px}
+.top nav a{margin-left:18px;font-size:.95rem;text-decoration:none;color:var(--cloud)}
+.top nav a:hover{color:var(--sun)}
+.staff{position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 22px,rgba(189,178,238,.09) 22px 24px);-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);pointer-events:none}
+.hero{position:relative;padding:28px 0 56px;overflow:hidden}
+.hero .wrap{position:relative;display:grid;gap:32px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,8.4vw,4.6rem);color:#fff;text-shadow:0 4px 0 var(--grape)}
+.lede{font-size:1.15rem;max-width:34ch;margin:18px 0 26px;color:var(--cloud)}
+.play{display:inline-flex;align-items:center;gap:12px;padding:16px 28px;border-radius:18px;background:var(--sun);color:var(--ink);font:800 1.2rem var(--rounded);text-decoration:none;box-shadow:0 6px 0 #c9a21a,0 14px 30px rgba(0,0,0,.35);transition:transform .12s,box-shadow .12s}
+.play:hover{transform:translateY(2px);box-shadow:0 4px 0 #c9a21a,0 10px 24px rgba(0,0,0,.35)}
+.play:active{transform:translateY(5px);box-shadow:0 1px 0 #c9a21a}
+.assure{margin:16px 0 0;color:var(--mist);font-size:.95rem}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;border:3px solid var(--grape);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.worm{position:absolute;right:8px;bottom:-34px;transform:scaleX(-1);width:130px;height:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
+section.block{padding-block:64px}
+.how{display:grid;gap:36px;align-items:center}
+.steps{list-style:none;counter-reset:s;margin:26px 0 0;padding:0;display:grid;gap:22px}
+.steps li{counter-increment:s;position:relative;padding-left:62px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--pink);color:#fff;font:800 1.3rem/44px var(--rounded);text-align:center;box-shadow:0 4px 0 #b32d4a}
+.steps h3{font-size:1.25rem;color:#fff;margin-bottom:4px}
+.steps p{margin:0;color:var(--cloud)}
+.phone{justify-self:center;width:min(280px,72vw);border-radius:32px;border:5px solid var(--grape);background:#0c0627;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.strip{display:flex;gap:18px;overflow-x:auto;padding:8px 20px 22px;margin:28px -20px 0;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.strip figure{flex:0 0 min(62vw,250px);margin:0;scroll-snap-align:center}
+.strip img{border-radius:22px;border:3px solid var(--grape);box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.more{max-width:60ch;color:var(--mist);margin:6px 0 0}
+.tunes{background:linear-gradient(180deg,transparent,rgba(42,24,112,.6) 12%,rgba(42,24,112,.6) 88%,transparent)}
+.tunes .intro{max-width:62ch;margin:14px 0 30px}
+.worlds{display:grid;gap:14px}
+.world{background:rgba(21,11,59,.7);border:2px solid #4a2bb8;border-radius:18px;padding:16px 18px}
+.world h3{font-size:1.15rem;color:var(--sun)}
+.world .tag{margin:2px 0 10px;color:var(--mist);font-size:.9rem}
+.world ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 8px}
+.world li{font-size:.9rem;padding:3px 11px;border-radius:99px;background:#3a2394;color:#fff}
+details.allworlds{margin-top:14px}
+details.allworlds>summary{cursor:pointer;display:inline-block;padding:10px 20px;border-radius:99px;border:2px solid var(--sun);color:var(--sun);font:800 1rem var(--rounded);list-style:none}
+details.allworlds>summary::-webkit-details-marker{display:none}
+details.allworlds[open]>summary{margin-bottom:14px}
+.faq{max-width:760px}
+.faq details{border-bottom:2px solid rgba(189,178,238,.25);padding:4px 0}
+.faq summary{cursor:pointer;padding:14px 0;font:800 1.08rem var(--rounded);color:#fff;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--sun);font-size:1.4rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq summary::-webkit-details-marker{display:none}
+.faq details p{margin:0 0 16px;color:var(--cloud);max-width:64ch}
+.cta{text-align:center;padding:64px 20px 48px}
+.cta h2{margin-bottom:22px}
+footer{padding:26px 20px 44px;color:var(--mist);font-size:.92rem;border-top:2px solid rgba(189,178,238,.18)}
+footer a{margin-right:16px}
+@media(max-width:640px){.top nav a:not(:last-child){display:none}}
+@media(min-width:820px){
+ .hero .wrap{grid-template-columns:1.05fr 1fr}
+ .how{grid-template-columns:1.1fr .9fr}
+ .worlds{grid-template-columns:repeat(2,1fr)}
+ .strip{margin-left:0;margin-right:0;padding-left:0;padding-right:0;overflow:visible}
+ .strip figure{flex:1 1 0;min-width:0}
+}
+@media(prefers-reduced-motion:no-preference){
+ .worm{animation:crawl 1.6s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes crawl{from{transform:scaleX(-1) translateX(-120px);opacity:0}to{transform:scaleX(-1);opacity:1}}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":["VideoGame","MobileApplication"],"name":"Musikli","url":"https://oriyakli1-ui.github.io/musikli-site/","image":"https://oriyakli1-ui.github.io/musikli-site/icon.png","installUrl":"https://play.google.com/store/apps/details?id=com.oriyakli.musikli","downloadUrl":"https://play.google.com/store/apps/details?id=com.oriyakli.musikli","isAccessibleForFree":true,"keywords":"relaxing music puzzle, piano puzzle, famous melodies, brain teaser","description":"Musikli is a free music puzzle game for Android where you tap winding notes off a packed board, and every note you free plays the next part of a famous public-domain melody.","genre":["Puzzle","Music"],"gamePlatform":"Android","operatingSystem":"Android","applicationCategory":"GameApplication","inLanguage":"en","author":{"@type":"Organization","name":"Musikli Games"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you play Musikli?","acceptedAnswer":{"@type":"Answer","text":"Tap a note to send it straight ahead off the board. If another note or a rest-stone is in its way it bumps back and you lose a heart. Clear every note before you run out of hearts or time."}},{"@type":"Question","name":"Is the music in Musikli copyrighted?","acceptedAnswer":{"@type":"Answer","text":"No. Every melody is in the public domain: traditional tunes and works by composers who died more than 100 years ago. All sounds are generated by the game itself."}},{"@type":"Question","name":"Does Musikli work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. All 200 levels and the daily challenge work without a connection. Only accounts and the global leaderboard need the internet."}},{"@type":"Question","name":"Is Musikli free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The game is free to play and can be played as a guest without creating an account. It contains optional reward videos (ads) that you choose to watch for a bonus; there are no banners and no ads that interrupt play."}},{"@type":"Question","name":"Is Musikli like Piano Tiles?","acceptedAnswer":{"@type":"Answer","text":"No. There is no rhythm and there are no falling tiles. It is a logic puzzle: you work out the order to tap the notes, and clearing the board plays the melody."}},{"@type":"Question","name":"Is Musikli relaxing?","acceptedAnswer":{"@type":"Answer","text":"Yes. Levels are short, no account is needed, and the sounds are gentle piano and music-box tones. Speed rounds are optional."}},{"@type":"Question","name":"What platforms is Musikli available on?","acceptedAnswer":{"@type":"Answer","text":"Android, on Google Play. An iOS version is not available yet."}},{"@type":"Question","name":"Is Musikli suitable for children?","acceptedAnswer":{"@type":"Answer","text":"The tunes are kid-friendly nursery songs and classics, but the app is rated for ages 13 and over and is not directed at children."}},{"@type":"Question","name":"How many levels does Musikli have?","acceptedAnswer":{"@type":"Answer","text":"200 levels in 20 worlds, plus a daily challenge and a Level Maker where you build your own boards."}},{"@type":"Question","name":"Which melodies are in Musikli?","acceptedAnswer":{"@type":"Answer","text":"200 well-known tunes, including Twinkle, Twinkle, Little Star, Ode to Joy, Fur Elise, Eine kleine Nachtmusik, Bridal Chorus, Swan Lake, Flight of the Bumblebee."}},{"@type":"Question","name":"How do I delete my Musikli account?","acceptedAnswer":{"@type":"Answer","text":"In the app, open Settings and tap Delete account. You can also request deletion by e-mail."}}]}</script>
 </head>
 <body>
+<header class="wrap top">
+<a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36">Musikli</a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#tunes">Tunes</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a></nav>
+</header>
 <main>
-<nav><a href="index.html">Musikli</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></nav>
-<h1>Musikli</h1>
-<p class="muted">Free the notes. Play the melody.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.oriyakli.musikli"><strong>Download on Google Play</strong></a></p>
-<h2>What is Musikli?</h2>
-<p>Musikli is a free music puzzle game for Android where you tap winding notes off a packed board, and every note you free plays the next part of a famous public-domain melody. When the board is clear you hear the whole tune.</p>
+<section class="hero">
+<div class="staff" aria-hidden="true"></div>
+<div class="wrap">
+<div>
+<h1>Free the notes. Play the melody.</h1>
+<p class="lede">A relaxing piano puzzle. Tap the winding notes off the board in the right order, and each note you free plays the next piece of a tune you know.</p>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.oriyakli.musikli&referrer=utm_source%3Dsite"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 3v18l15-9z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Get it on Google Play</a>
+<p class="assure">Free on Android. Works offline. No account needed.</p>
+</div>
+<div class="hero-art">
+<img src="img/hero.webp" width="1024" height="500" alt="Musikli: a smiling pink music note and the tagline Free the notes, play the melody" fetchpriority="high">
+<svg class="worm" viewBox="0 0 160 110" role="img" aria-label="A smiling note winding along the staff"><path d="M20 90 H100 Q130 90 130 60 V28" fill="none" stroke="#c23a58" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 90 H100 Q130 90 130 60 V28" fill="none" stroke="#ff5a7a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><circle cx="130" cy="30" r="22" fill="#ff5a7a" stroke="#c23a58" stroke-width="4"/><circle cx="122" cy="26" r="7" fill="#fff"/><circle cx="140" cy="26" r="7" fill="#fff"/><circle cx="124" cy="27" r="3.4" fill="#150b3b"/><circle cx="142" cy="27" r="3.4" fill="#150b3b"/><path d="M121 38q9 7 18 0" fill="none" stroke="#7a1d33" stroke-width="3.5" stroke-linecap="round"/></svg>
+</div>
+</div>
+</section>
+
+<section class="block wrap how" id="how">
+<div>
 <h2>How it works</h2>
-<ol>
-<li>Look at the board: every note has eyes showing the direction it will fly.</li>
-<li>Tap a note to send it straight ahead. If something is in its way it bumps back, so plan the order.</li>
-<li>Free every note and the melody plays in full.</li>
+<ol class="steps">
+<li><h3>Read the board</h3><p>Every note has eyes. They show which way it will fly.</p></li>
+<li><h3>Tap to set one free</h3><p>With a clear path it zooms off and plays its note. If something is in the way it bumps back and you lose a heart, so plan the order.</p></li>
+<li><h3>Clear it and hear the tune</h3><p>Name the melody for bonus points, then it joins your Songbook.</p></li>
 </ol>
-<h2>Who is it for?</h2>
-<p>Anyone who wants a relaxing break, music lovers, and puzzle fans. The tunes are kid-friendly classics, but the app is rated 13+ and is not directed at children.</p>
-<h2>Musikli vs other music games</h2>
-<p>Musikli is a logic puzzle, not a rhythm game. You are not tapping to a beat or chasing falling tiles; you think about the order, and the music is your reward.</p>
-<h2>What is in the game</h2>
-<ul>
-<li>200 levels across 20 worlds, each built on a different well-known melody.</li>
-<li>Every board has its own shape, and every 10th level is a picture painted by the notes.</li>
-<li>Nursery tunes, folk songs, carols and classical themes by Beethoven, Mozart, Bach, Vivaldi, Tchaikovsky and more.</li>
-<li>A new daily challenge every day and a weekly champions leaderboard.</li>
-<li>Five instruments to unlock, from grand piano to retro arcade chip.</li>
-<li>Free to play. No account needed.</li>
-</ul>
-<h2>Frequently asked questions</h2>
-<p><strong>How do you play Musikli?</strong><br>Tap a note to send it straight ahead off the board. If another note or a rest-stone is in its way it bumps back and you lose a heart. Clear every note before you run out of hearts or time.</p>
-<p><strong>Is the music in Musikli copyrighted?</strong><br>No. Every melody is in the public domain: traditional tunes and works by composers who died more than 100 years ago. All sounds are generated by the game itself.</p>
-<p><strong>Does Musikli work offline?</strong><br>Yes. All 200 levels and the daily challenge work without a connection. Only accounts and the global leaderboard need the internet.</p>
-<p><strong>Is Musikli free?</strong><br>Yes. The game is free to play and can be played as a guest without creating an account. It contains optional reward videos (ads) that you choose to watch for a bonus; there are no banners and no ads that interrupt play.</p>
-<p><strong>Is Musikli like Piano Tiles?</strong><br>No. There is no rhythm and there are no falling tiles. It is a logic puzzle: you work out the order to tap the notes, and clearing the board plays the melody.</p>
-<p><strong>Is Musikli relaxing?</strong><br>Yes. Levels are short, no account is needed, and the sounds are gentle piano and music-box tones. Speed rounds are optional.</p>
-<p><strong>What platforms is Musikli available on?</strong><br>Android, on Google Play. An iOS version is not available yet.</p>
-<p><strong>Is Musikli suitable for children?</strong><br>The tunes are kid-friendly nursery songs and classics, but the app is rated for ages 13 and over and is not directed at children.</p>
-<p><strong>How many levels does Musikli have?</strong><br>200 levels in 20 worlds, plus a daily challenge and a Level Maker where you build your own boards.</p>
-<p><strong>Which melodies are in Musikli?</strong><br>200 well-known tunes, including Twinkle, Twinkle, Little Star, Ode to Joy, Fur Elise, Eine kleine Nachtmusik, Bridal Chorus, Swan Lake, Flight of the Bumblebee.</p>
-<p><strong>How do I delete my Musikli account?</strong><br>In the app, open Settings and tap Delete account. You can also request deletion by e-mail.</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.oriyakli.musikli">Download on Google Play</a></p>
-<p class="muted">Contact: lvlupkli@gmail.com</p>
+</div>
+<div class="phone"><img src="img/gameplay.webp" width="320" height="376" alt="Gameplay: tapping notes off a small board while the progress bar fills" loading="lazy" decoding="async"></div>
+</section>
+
+<section class="block wrap" id="screens" aria-labelledby="screens-h">
+<h2 id="screens-h">A look inside</h2>
+<div class="strip" tabindex="0" aria-label="Screenshots">
+<figure><img src="img/shot-1.webp" width="540" height="960" alt="A colourful Musikli board with winding notes mid-puzzle" loading="lazy" decoding="async"></figure>
+<figure><img src="img/shot-2.webp" width="540" height="960" alt="The "Name that tune" question after clearing a board" loading="lazy" decoding="async"></figure>
+<figure><img src="img/shot-3.webp" width="540" height="960" alt="A giant picture board from level 101" loading="lazy" decoding="async"></figure>
+<figure><img src="img/shot-4.webp" width="540" height="960" alt="The win screen with three stars and the melody title" loading="lazy" decoding="async"></figure>
+<figure><img src="img/shot-5.webp" width="540" height="960" alt="Instruments in the shop: grand piano, music box, kalimba and more" loading="lazy" decoding="async"></figure>
+<figure><img src="img/shot-8.webp" width="540" height="960" alt="The Level Maker where you draw a board and share a code" loading="lazy" decoding="async"></figure>
+</div>
+<p class="more">There is also a new daily challenge every day with a streak, a lucky wheel, a weekly leaderboard, 7 speed rounds, a Level Maker for your own boards and 10 instruments to unlock.</p>
+</section>
+
+<section class="block tunes" id="tunes">
+<div class="wrap">
+<h2>200 tunes you already know</h2>
+<p class="intro">Every level is a different well-known melody, and it stays a mystery until you finish. Nursery rhymes, folk songs, carols and classical themes. They are all public domain and played by the game's own synthesizer, so there is no recorded music to license.</p>
+<div class="worlds">
+<section class="world"><h3>First Notes</h3><p class="tag">Nursery tunes everyone knows</p><ul><li>Twinkle, Twinkle, Little Star</li><li>Mary Had a Little Lamb</li><li>Frere Jacques</li><li>London Bridge Is Falling Down</li><li>Row, Row, Row Your Boat</li><li>Old MacDonald Had a Farm</li><li>Jingle Bells</li><li>Ode to Joy</li><li>Yankee Doodle</li><li>Oh! Susanna</li></ul></section>
+<section class="world"><h3>Campfire Songs</h3><p class="tag">Folk songs &amp; carols</p><ul><li>When the Saints Go Marching In</li><li>Oh My Darling, Clementine</li><li>Auld Lang Syne</li><li>Amazing Grace</li><li>Silent Night</li><li>We Wish You a Merry Christmas</li><li>Deck the Halls</li><li>Joy to the World</li><li>Greensleeves</li><li>Scarborough Fair</li></ul></section>
+<section class="world"><h3>Concert Hall</h3><p class="tag">Classical hits + rest-stones</p><ul><li>Fur Elise</li><li>Eine kleine Nachtmusik</li><li>Minuet in G</li><li>Brahms' Lullaby</li><li>Canon in D</li><li>Spring (The Four Seasons)</li><li>Symphony No. 5</li><li>William Tell Overture</li><li>Can-Can</li><li>Turkish March</li></ul></section>
+<section class="world"><h3>World Tour</h3><p class="tag">Melodies from every continent + frozen notes</p><ul><li>La Cucaracha</li><li>Korobeiniki</li><li>Sakura Sakura</li><li>Londonderry Air (Danny Boy)</li><li>Habanera (Carmen)</li><li>Toreador Song (Carmen)</li><li>The Blue Danube</li><li>Bridal Chorus</li><li>La donna e mobile</li><li>Morning Mood (Peer Gynt)</li></ul></section>
+</div>
+<details class="allworlds"><summary>Show all 20 worlds</summary>
+<div class="worlds">
+<section class="world"><h3>Masterworks</h3><p class="tag">Masterpieces for true maestros</p><ul><li>In the Hall of the Mountain King</li><li>Swan Lake</li><li>Dance of the Sugar Plum Fairy</li><li>Toccata and Fugue in D minor</li><li>Symphony No. 40</li><li>Moonlight Sonata</li><li>Ride of the Valkyries</li><li>The Entertainer</li><li>1812 Overture</li><li>Flight of the Bumblebee</li></ul></section>
+<section class="world"><h3>Playground</h3><p class="tag">More nursery favourites</p><ul><li>Pop Goes the Weasel</li><li>Hot Cross Buns</li><li>Three Blind Mice</li><li>Hickory Dickory Dock</li><li>Humpty Dumpty</li><li>Lightly Row</li><li>Here We Go Round the Mulberry Bush</li><li>This Old Man</li><li>Sing a Song of Sixpence</li><li>Bingo</li></ul></section>
+<section class="world"><h3>Sing-Along</h3><p class="tag">Songs for the whole room</p><ul><li>Go Tell Aunt Rhody</li><li>Skip to My Lou</li><li>The Farmer in the Dell</li><li>Camptown Races</li><li>For He's a Jolly Good Fellow</li><li>Hush, Little Baby</li><li>Oranges and Lemons</li><li>Hey Diddle Diddle</li><li>There's a Hole in My Bucket</li><li>Old King Cole</li></ul></section>
+<section class="world"><h3>Wild Frontier</h3><p class="tag">Songs of the open range</p><ul><li>Home on the Range</li><li>Red River Valley</li><li>Shenandoah</li><li>Old Folks at Home (Swanee River)</li><li>Aura Lee</li><li>On Top of Old Smoky</li><li>Old Joe Clark</li><li>Soldier's Joy</li><li>Michael, Row the Boat Ashore</li><li>Battle Hymn of the Republic</li></ul></section>
+<section class="world"><h3>Winter Lights</h3><p class="tag">Carols by the fire</p><ul><li>Angels We Have Heard on High</li><li>God Rest You Merry, Gentlemen</li><li>O Come, All Ye Faithful</li><li>Hark! The Herald Angels Sing</li><li>Away in a Manger</li><li>We Three Kings</li><li>Ding Dong Merrily on High</li><li>O Little Town of Bethlehem</li><li>It Came Upon the Midnight Clear</li><li>O Christmas Tree</li></ul></section>
+<section class="world"><h3>Harbour &amp; Highlands</h3><p class="tag">Shanties and jigs - then the gala night</p><ul><li>Drunken Sailor</li><li>The Irish Washerwoman</li><li>The British Grenadiers</li><li>The Girl I Left Behind Me</li><li>The Keel Row</li><li>Spanish Ladies</li><li>Skye Boat Song</li><li>Bobby Shafto's Gone to Sea</li><li>My Bonnie Lies over the Ocean</li><li>Te Deum (Prelude)</li></ul></section>
+<section class="world"><h3>Fairy-Tale Forest</h3><p class="tag">Songs from the old woods</p><ul><li>Cuckoo, Cuckoo</li><li>All My Little Ducklings</li><li>Buzz, Buzz, Buzz</li><li>Fox, You Stole the Goose</li><li>All the Birds Are Back</li><li>The Cuckoo and the Donkey</li><li>The Birds' Wedding</li><li>Green Are All My Dresses</li><li>O du lieber Augustin</li><li>Die Gedanken sind frei</li></ul></section>
+<section class="world"><h3>Paris Carousel</h3><p class="tag">Chansons everyone hums</p><ul><li>Au clair de la lune</li><li>Sur le pont d'Avignon</li><li>Alouette</li><li>Il etait une bergere</li><li>Le bon roi Dagobert</li><li>Il court, il court, le furet</li><li>A la claire fontaine</li><li>Il pleut, il pleut, bergere</li><li>Aupres de ma blonde</li><li>Le Carillon de Vendome</li></ul></section>
+<section class="world"><h3>Baroque Court</h3><p class="tag">Trumpets, dances and chorales</p><ul><li>Jesu, Joy of Man's Desiring</li><li>Bourree in E minor</li><li>Sheep May Safely Graze</li><li>Vom Himmel hoch</li><li>See, the Conquering Hero Comes</li><li>Minuet (Boccherini)</li><li>Lasst uns erfreuen</li><li>March of the Kings</li><li>Badinerie</li><li>Innsbruck, I Must Leave You</li></ul></section>
+<section class="world"><h3>Vienna Classics</h3><p class="tag">Haydn, Mozart, Beethoven, Schubert</p><ul><li>Surprise Symphony</li><li>Emperor Quartet</li><li>Sonata in C (K. 545)</li><li>Ave verum corpus</li><li>Symphony No. 25</li><li>London Symphony</li><li>Symphony No. 8</li><li>Unfinished Symphony</li><li>Great C major Symphony</li><li>Jupiter Symphony</li></ul></section>
+<section class="world"><h3>Romantic Hearts</h3><p class="tag">Big feelings, bigger melodies</p><ul><li>Nocturne Op. 9 No. 2</li><li>Traumerei</li><li>Violin Concerto in E minor</li><li>Symphony No. 4 (Brahms)</li><li>Heidenroslein</li><li>Symphony No. 5 (Tchaikovsky)</li><li>Symphonie fantastique</li><li>Waltz in Five (Pathetique)</li><li>Pathetique Symphony</li><li>The Moldau</li></ul></section>
+<section class="world"><h3>Village Green</h3><p class="tag">Wandering songs</p><ul><li>Muss i denn</li><li>Das Wandern ist des Mullers Lust</li><li>A Hunter from the Palatinate</li><li>In March the Farmer</li><li>When All the Fountains Flow</li><li>Ade zur guten Nacht</li><li>Two Royal Children</li><li>If I Were a Little Bird</li><li>Der Mond ist aufgegangen</li><li>On the Swabian Railway</li></ul></section>
+<section class="world"><h3>Far Horizons</h3><p class="tag">Melodies from distant shores</p><ul><li>Arirang</li><li>Mo Li Hua (Jasmine Flower)</li><li>Jarabe Tapatio</li><li>Las Mananitas</li><li>Ma'oz Tzur</li><li>O Canada</li><li>Oyfn Pripetshik</li><li>Du gamla, du fria</li><li>Tarantella Napoletana</li><li>All Through the Night</li></ul></section>
+<section class="world"><h3>Drums &amp; Dreams</h3><p class="tag">Lullabies and little marches</p><ul><li>Sleep, Baby, Sleep</li><li>Do You Know How Many Stars</li><li>Guter Mond, du gehst so stille</li><li>Shall We Gather at the River</li><li>Compere Guilleri</li><li>Dansons la capucine</li><li>En passant par la Lorraine</li><li>Il etait un petit navire</li><li>Le Temps des cerises</li><li>Le roi a fait battre tambour</li></ul></section>
+<section class="world"><h3>Candlelight Carols</h3><p class="tag">Old carols, softly sung</p><ul><li>Here We Come A-wassailing</li><li>Gloucestershire Wassail</li><li>Bring a Torch, Jeanette, Isabella</li><li>Coventry Carol</li><li>Once in Royal David's City</li><li>O Come, O Come, Emmanuel</li><li>Ihr Kinderlein, kommet</li><li>Lo, How a Rose</li><li>Lasst uns froh und munter sein</li><li>O du frohliche</li></ul></section>
+<section class="world"><h3>Encore!</h3><p class="tag">The grand finale</p><ul><li>Promenade (Pictures at an Exhibition)</li><li>Emperor Waltz</li><li>Symphony No. 1 (Finale)</li><li>Polovtsian Dances</li><li>Clarinet Concerto</li><li>The Skaters' Waltz</li><li>Farandole</li><li>Prelude in C major</li><li>Wedding March</li><li>Radetzky March</li></ul></section>
+</div>
+</details>
+</div>
+</section>
+
+<section class="block wrap faq" id="faq">
+<h2>Questions</h2>
+<div>
+<details><summary>How do you play Musikli?</summary><p>Tap a note to send it straight ahead off the board. If another note or a rest-stone is in its way it bumps back and you lose a heart. Clear every note before you run out of hearts or time.</p></details>
+<details><summary>Is the music in Musikli copyrighted?</summary><p>No. Every melody is in the public domain: traditional tunes and works by composers who died more than 100 years ago. All sounds are generated by the game itself.</p></details>
+<details><summary>Does Musikli work offline?</summary><p>Yes. All 200 levels and the daily challenge work without a connection. Only accounts and the global leaderboard need the internet.</p></details>
+<details><summary>Is Musikli free?</summary><p>Yes. The game is free to play and can be played as a guest without creating an account. It contains optional reward videos (ads) that you choose to watch for a bonus; there are no banners and no ads that interrupt play.</p></details>
+<details><summary>Is Musikli like Piano Tiles?</summary><p>No. There is no rhythm and there are no falling tiles. It is a logic puzzle: you work out the order to tap the notes, and clearing the board plays the melody.</p></details>
+<details><summary>Is Musikli relaxing?</summary><p>Yes. Levels are short, no account is needed, and the sounds are gentle piano and music-box tones. Speed rounds are optional.</p></details>
+<details><summary>What platforms is Musikli available on?</summary><p>Android, on Google Play. An iOS version is not available yet.</p></details>
+<details><summary>Is Musikli suitable for children?</summary><p>The tunes are kid-friendly nursery songs and classics, but the app is rated for ages 13 and over and is not directed at children.</p></details>
+<details><summary>How many levels does Musikli have?</summary><p>200 levels in 20 worlds, plus a daily challenge and a Level Maker where you build your own boards.</p></details>
+<details><summary>Which melodies are in Musikli?</summary><p>200 well-known tunes, including Twinkle, Twinkle, Little Star, Ode to Joy, Fur Elise, Eine kleine Nachtmusik, Bridal Chorus, Swan Lake, Flight of the Bumblebee.</p></details>
+<details><summary>How do I delete my Musikli account?</summary><p>In the app, open Settings and tap Delete account. You can also request deletion by e-mail.</p></details>
+</div>
+</section>
+
+<section class="cta wrap">
+<h2>Ready to free a few notes?</h2>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.oriyakli.musikli&referrer=utm_source%3Dsite"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 3v18l15-9z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Get it on Google Play</a>
+</section>
 </main>
+<footer class="wrap">
+<a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a><a href="mailto:lvlupkli@gmail.com">lvlupkli@gmail.com</a>
+<p>Musikli by Musikli Games. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+</footer>
 </body>
 </html>

@@ -8,6 +8,8 @@
 - Genre: puzzle, music, casual.
 - Content: 200 levels in 20 worlds, each built on a different famous melody.
 - Modes: level campaign, daily challenge, weekly champions leaderboard.
+- Also: Level Maker (build and share your own boards), 7 speed rounds, 10 unlockable instruments, a Songbook that collects every tune you free.
+- Website: https://oriyakli1-ui.github.io/musikli-site/
 - Works offline. No account required.
 - All melodies are public domain; all sounds are synthesized on the device (no audio recordings).
 - No board can become unwinnable: freeing a note never blocks another note.
