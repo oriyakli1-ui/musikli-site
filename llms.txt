@@ -50,7 +50,7 @@ No. Every melody is in the public domain: traditional tunes and works by compose
 Yes. All 200 levels and the daily challenge work without a connection. Only accounts and the global leaderboard need the internet.
 
 ### Is Musikli free?
-Yes. The game is free to play and can be played as a guest without creating an account. It contains optional reward videos (ads) that you choose to watch for a bonus; there are no banners and no ads that interrupt play.
+Yes. The game is free to play and can be played as a guest without creating an account. It contains ads: optional reward videos that you choose to watch for a bonus, and an occasional full-screen ad between levels. No ad appears in the middle of a level, and there are no banners.
 
 ### Is Musikli like Piano Tiles?
 No. There is no rhythm and there are no falling tiles. It is a logic puzzle: you work out the order to tap the notes, and clearing the board plays the melody.
